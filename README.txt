@@ -1,0 +1,3 @@
+Install via Appearance > Themes > Add New > Upload Theme. Activate on a test site first.
+Appearance > Customize > Portfolio Profile: change photo and contact values. Review all contact links before publishing.
+Portfolio Projects: add a title, featured image, category (Logos, Posters, Banners, Brochures, Cards, Hoardings or Art), and software names in Excerpt. Published projects appear alongside bundled artwork. To replace the bundled gallery, enable Hide bundled gallery in Customize. Bundled entries are stored in projects.json; biography and experience are in index.php. Google Fonts requires internet. This is a custom classic theme, not Elementor.
